@@ -26,30 +26,30 @@
 ## 動作確認
 - Google Chrome（Windows）で動作確認済み  
 ## 利用ツール、利用サイト  
-・Visual Studio Code  
-・サクラエディタ  
-・ペイント(Microsoft Paint)  
-・Snipping Tool(画面キャプチャーツール)  
-・ChatGPT  
+- Visual Studio Code  
+- サクラエディタ  
+- ペイント(Microsoft Paint)  
+- Snipping Tool(画面キャプチャーツール)  
+- ChatGPT  
 https://chatgpt.com/  
-・GitHub  
+- GitHub  
 https://github.co.jp/   
-・ラッコツール　動画をGIFに変換  
+- ラッコツール　動画をGIFに変換  
 https://rakko.tools/tools/86/  
-・Qiita【保存版】Webフロントエンド基礎力（初心者向け）  
+- Qiita【保存版】Webフロントエンド基礎力（初心者向け）  
 https://qiita.com/teradonburi/items/43c52d7cffc318e9b1e9  
-・ライフゲームを15分で作ってみた【JavaScript実況プログラミング】  
+- ライフゲームを15分で作ってみた【JavaScript実況プログラミング】  
 https://youtu.be/cpqjVmu9Ghg?si=wFTSS9BRSAn0b8Ob  
-・プログラミング講座@youtube(テトリス制作、シューティングゲーム)  
+- プログラミング講座@youtube(テトリス制作、シューティングゲーム)  
 https://aki28.com/  
-・【プログラミング入門】オセロゲームを作ろう！-総集編-【HTML/CSS/JavaScript】  
+- 【プログラミング入門】オセロゲームを作ろう！-総集編-【HTML/CSS/JavaScript】  
 https://youtu.be/Knbc0SRP2xs?si=6FGoAgYcadE1gtd2  
-・Javascriptゲームプログラミング初級【ブロック崩し】if文・for文・関数・Gameの基礎・アニメーションについて学べます。  
-　Javascript入門 | ジャバスクリプト初心者 ゲーム開発  
+- Javascriptゲームプログラミング初級【ブロック崩し】if文・for文・関数・Gameの基礎・アニメーションについて学べます。  
+Javascript入門 | ジャバスクリプト初心者 ゲーム開発  
 https://youtu.be/g2FlXCSy0yI?si=9Cm1PQlaGLmFXxHF  
-・スクロールしたら要素をフワっとアニメーションして、表示させる方法を紹介！  
+- スクロールしたら要素をフワっとアニメーションして、表示させる方法を紹介！  
 https://youtu.be/zJZ3B4QKzZI?si=KGHHTS5XeGCbQp56  
-・ASMR Programming - Calculator App Coding - No Talking  
+- ASMR Programming - Calculator App Coding - No Talking  
 https://youtu.be/sBJmRD7kNTk?si=N61A8fQgi9Tk1A66  
 ・Build Infinite Carousel Animations in 4 Minutes  
 https://youtu.be/KD1Yo8a_Qis?si=DBNhDi6H2qJlyNv8  
