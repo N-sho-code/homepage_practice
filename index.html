@@ -1,29 +1,31 @@
 <!doctype html>
 <html>
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>タイトル</title>
-<link rel="stylesheet" href="css\style.css">
-<link rel="stylesheet" href="css\hamburger.css">
-<link rel="stylesheet" href="css\responsive.css">
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>タイトル</title>
+	<link rel="stylesheet" href="css\style.css">
+	<link rel="stylesheet" href="css\hamburger.css">
+	<link rel="stylesheet" href="css\responsive.css">
 </head>
+
 <body>
 	<script>
 		document.addEventListener('DOMContentLoaded', function () {
 			const toggle = document.querySelector('.menu-toggle');
 			const menu = document.querySelector('.nav-menu');
-	
+
 			toggle.addEventListener('click', function () {
-			menu.classList.toggle('active');
+				menu.classList.toggle('active');
 			});
 		});
-		</script>
+	</script>
 	<div class="wrapper">
 		<!-- ヘッター -->
 		<header class="header">
 			<h1 class="logo"><a href="index.html"><img src="images\HOME_PAGE_logo(ChatGPT).png" alt="読み込みエラー"></a></h1>
-			<button class="menu-toggle" >☰</button>
+			<button class="menu-toggle">☰</button>
 			<nav class="nav">
 				<ul class="nav-menu">
 					<li><a href="index.html">ホーム</a></li>
@@ -34,29 +36,23 @@
 				</ul>
 			</nav>
 		</header>
-	<!-- ヘッター ここまで-->
-	<!-- メイン -->
-	<main>
-	<h2>ホーム</h2>
-	<h2>サークル名：Project Polaris（プロジェクト・ポラリス）</h2>
-	<img src="images\circle_logo(ChatGPT).png" alt="読み込みエラー">
-	<p>東都高等学校の生徒によって結成されたWeb制作サークル。「北極星のように、誰かの道しるべになるようなサイトを作りたい」という想いが込められている。</p>
-	<h2 id="info">新着情報</h2>
-		<ol>
-			<li>「文化祭2025」公式サイト（準備中）</li>
-			<li>地元紹介Webマガジン（公開予定）</li>
-		</ol>
-		
-
-	
-
-
-
-
-	</main>
-	<footer class="footer">
-		<p>&copy;Copyright TEST HOME PAGE. ALL rights reserved.</p>
-	</footer>
-</div>
+		<!-- ヘッター ここまで-->
+		<!-- メイン -->
+		<main>
+			<h2>ホーム</h2>
+			<h2>サークル名：Project Polaris（プロジェクト・ポラリス）</h2>
+			<img src="images\circle_logo(ChatGPT).png" alt="読み込みエラー">
+			<p>東都高等学校の生徒によって結成されたWeb制作サークル。「北極星のように、誰かの道しるべになるようなサイトを作りたい」という想いが込められている。</p>
+			<h2 id="info">新着情報</h2>
+			<ol>
+				<li>「文化祭2025」公式サイト（準備中）</li>
+				<li>地元紹介Webマガジン（公開予定）</li>
+			</ol>
+		</main>
+		<footer class="footer">
+			<p>&copy;Copyright TEST HOME PAGE. ALL rights reserved.</p>
+		</footer>
+	</div>
 </body>
+
 </html>
